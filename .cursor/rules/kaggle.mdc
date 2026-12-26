@@ -1,0 +1,12 @@
+---
+description: Kaggle login and GPU notebook usage for PSP
+alwaysApply: true
+---
+
+# Kaggle
+
+When a task needs Kaggle, read `C:\Mostafa\PSP\KAGGLE.md` first and follow it.
+
+- Sign in as Pars Synergy, username `parssynergy`, with the Google account named in that file.
+- Do not copy passwords, cookies, or API tokens into a repo, commit, or chat.
+- The working notebook is `https://www.kaggle.com/code/parssynergy/6gb-ai-model/edit`.
